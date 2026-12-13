@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloudscape | Weather App</title>
+    <link rel="stylesheet" href="weather.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <header class="topbar">
+            <div class="brand">
+                <span class="brand-icon">☁</span>
+                <span>cloudscape</span>
+            </div>
+
+            <div class="topbar-right">
+                <span class="live-label">
+                    <span class="live-dot"></span>
+                    LIVE WEATHER
+                </span>
+                <button id="unitToggle" class="unit-toggle" type="button">
+                    °C <span>/</span> °F
+                </button>
+            </div>
+        </header>
+
+        <main>
+
+            <section class="welcome-section">
+                <div>
+                    <p class="eyebrow">WEATHER AT A GLANCE</p>
+                    <h1>Discover your <span>weather.</span></h1>
+                    <p class="welcome-text">
+                        Stay ahead of the weather, wherever you go.
+                    </p>
+                </div>
+            </section>
+
+            <section class="search-section">
+                <form id="searchForm" class="search-box">
+                    <span class="search-icon">⌕</span>
+                    <input
+                        type="text"
+                        id="cityInput"
+                        placeholder="Search for a city..."
+                        autocomplete="off"
+                        required
+                    >
+                    <button type="submit" id="searchButton">Search</button>
+                </form>
+
+                <button id="locationButton" class="location-button" type="button">
+                    ◎ Use My Location
+                </button>
+            </section>
+
+            <p id="message" class="message"></p>
+
+            <section class="weather-section">
+
+                <div class="weather-main-card">
+                    <div class="weather-heading">
+                        <div>
+                            <p class="card-label">CURRENT WEATHER</p>
+                            <h2 id="cityName">Search a city</h2>
+                            <p id="currentDate">Your weather starts here</p>
+                        </div>
+
+                        <div class="weather-icon" id="weatherIcon">☀️</div>
+                    </div>
+
+                    <div class="temperature-area">
+                        <div class="temperature" id="temperature">--°</div>
+                        <div class="weather-description">
+                            <h3 id="weatherCondition">Waiting for location</h3>
+                            <p id="feelsLike">Feels like --°</p>
+                        </div>
+                    </div>
+
+                    <div class="weather-footer">
+                        <span>Today's weather</span>
+                        <span id="weatherSummary">Search to get started</span>
+                    </div>
+                </div>
+
+                <div class="details-grid">
+
+                    <div class="detail-card humidity-card">
+                        <div class="detail-top">
+                            <span class="detail-icon">💧</span>
+                            <span class="detail-label">HUMIDITY</span>
+                        </div>
+                        <h3 id="humidity">--%</h3>
+                        <p>Relative humidity</p>
+                    </div>
+
+                    <div class="detail-card wind-card">
+                        <div class="detail-top">
+                            <span class="detail-icon">🌬️</span>
+                            <span class="detail-label">WIND SPEED</span>
+                        </div>
+                        <h3 id="windSpeed">-- km/h</h3>
+                        <p>Current wind speed</p>
+                    </div>
+
+                    <div class="detail-card pressure-card">
+                        <div class="detail-top">
+                            <span class="detail-icon">🌡️</span>
+                            <span class="detail-label">PRESSURE</span>
+                        </div>
+                        <h3 id="pressure">-- hPa</h3>
+                        <p>Atmospheric pressure</p>
+                    </div>
+
+                    <div class="detail-card cloud-card">
+                        <div class="detail-top">
+                            <span class="detail-icon">☁️</span>
+                            <span class="detail-label">CLOUD COVER</span>
+                        </div>
+                        <h3 id="cloudCover">--%</h3>
+                        <p>Cloud coverage</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="forecast-section">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">PLAN AHEAD</p>
+                        <h2>5-Day Forecast</h2>
+                    </div>
+                    <span class="forecast-note">Coming days</span>
+                </div>
+
+                <div class="forecast-grid" id="forecastGrid">
+                    <div class="forecast-placeholder">
+                        Search for a city to see its forecast.
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>Made with ☁️ by Cloudscape</p>
+            <p>Weather data powered by Open-Meteo</p>
+        </footer>
+
+    </div>
+
+    <script src="weather.js"></script>
+</body>
+</html>
